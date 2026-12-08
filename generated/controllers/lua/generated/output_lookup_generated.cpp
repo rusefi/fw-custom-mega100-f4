@@ -100,6 +100,9 @@ float getOutputValueByHash(const int hash) {
 // isMapAveraging
 		case -1626840525:
 			return engine->outputChannels.isMapAveraging;
+// supportsFreshScatter
+		case 1734661443:
+			return engine->outputChannels.supportsFreshScatter;
 // RPMValue
 		case 1699696209:
 			return engine->outputChannels.RPMValue;
@@ -955,6 +958,12 @@ float getOutputValueByHash(const int hash) {
 // rawFlexFreq
 		case -1935221780:
 			return engine->outputChannels.rawFlexFreq;
+// cpuLoad
+		case -699845779:
+			return engine->outputChannels.cpuLoad;
+// irqLoad
+		case -1467445455:
+			return engine->outputChannels.irqLoad;
 // baseDwell
 		case -1777838088:
 			return engine->ignitionState.baseDwell;
