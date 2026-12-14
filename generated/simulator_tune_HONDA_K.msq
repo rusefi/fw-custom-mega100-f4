@@ -591,7 +591,7 @@
          1050
 </constant>
         <constant digits="0" name="byFirmwareVersion" units="index">0</constant>
-        <constant digits="0" name="calibrationBirthday" units="">20261210</constant>
+        <constant digits="0" name="calibrationBirthday" units="">20261214</constant>
         <constant digits="0" name="camDecoder2jzPosition" units="angle">95</constant>
         <constant digits="0" name="camDecoder2jzPrecision" units="">40</constant>
         <constant name="camInputs1">"NONE"</constant>
@@ -5541,8 +5541,8 @@
 </constant>
         <constant name="yesUnderstandLocking">"no"</constant>
     </page>
-    <versionInfo firmwareInfo="20261207" nPages="1" signature="rusEFI main.2026.12.10.mega100.3193728216" version="5.0"/>
-    <bibliography author="rusEFI 20261207" writeDate="date"/>
+    <versionInfo firmwareInfo="20261213" nPages="1" signature="rusEFI main.2026.12.14.mega100.3653789855" version="5.0"/>
+    <bibliography author="rusEFI 20261213" writeDate="date"/>
     <settings/>
     <userComments/>
 </msq>
