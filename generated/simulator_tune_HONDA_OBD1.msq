@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <msq xmlns="http://www.msefi.com/:msq">
     <page/>
-    <page number="0" size="17984">
+    <page number="0" size="18008">
         <constant name="accelEnrichmentMode">"MS Adder"</constant>
         <constant name="accelerometerCsPin">"NONE"</constant>
         <constant name="accelerometerCsPinMode">"default"</constant>
@@ -591,7 +591,7 @@
          1050
 </constant>
         <constant digits="0" name="byFirmwareVersion" units="index">0</constant>
-        <constant digits="0" name="calibrationBirthday" units="">20261227</constant>
+        <constant digits="0" name="calibrationBirthday" units="">20261228</constant>
         <constant digits="0" name="camDecoder2jzPosition" units="angle">95</constant>
         <constant digits="0" name="camDecoder2jzPrecision" units="">40</constant>
         <constant name="camInputs1">"NONE"</constant>
@@ -919,7 +919,7 @@
         <constant digits="0" name="customSentTpsMax" units="">0</constant>
         <constant digits="0" name="customSentTpsMin" units="">0</constant>
         <constant name="cutFuelOnHardLimit">"yes"</constant>
-        <constant name="cutSparkOnHardLimit">"yes"</constant>
+        <constant name="cutSparkOnHardLimit">"no"</constant>
         <constant digits="0" name="cylinderBankSelect1" units="">1</constant>
         <constant digits="0" name="cylinderBankSelect10" units="">1</constant>
         <constant digits="0" name="cylinderBankSelect11" units="">1</constant>
@@ -1422,6 +1422,30 @@
 </constant>
         <constant digits="0" name="gapTrackingLengthOverride" units="count">0</constant>
         <constant digits="0" name="gapVvtTrackingLengthOverride" units="count">0</constant>
+        <constant cols="1" digits="0" name="gearBasedClosedLoopBoostAdder" rows="10" units="kPa">
+         0
+         0
+         0
+         0
+         0
+         0
+         0
+         0
+         0
+         0
+</constant>
+        <constant cols="1" digits="0" name="gearBasedClosedLoopBoostLimiter" rows="10" units="kPa">
+         1200
+         1200
+         1200
+         1200
+         1200
+         1200
+         1200
+         1200
+         1200
+         1200
+</constant>
         <constant cols="1" digits="1" name="gearBasedOpenLoopBoostAdder" rows="10" units="%">
          0.0
          0.0
@@ -1433,6 +1457,18 @@
          0.0
          0.0
          0.0
+</constant>
+        <constant cols="1" digits="1" name="gearBasedOpenLoopBoostLimiter" rows="10" units="%">
+         100.0
+         100.0
+         100.0
+         100.0
+         100.0
+         100.0
+         100.0
+         100.0
+         100.0
+         100.0
 </constant>
         <constant name="gearControllerMode">"None"</constant>
         <constant name="gearDetectionRpmSourceIsInputShaftSpeed">"Engine RPM"</constant>
@@ -4975,13 +5011,13 @@
 </constant>
         <constant cols="8" digits="2" name="tpsTpsAccelTable" rows="8" units="ms/frac">
          0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
-         10.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
-         17.0 10.0 0.0 0.0 0.0 0.0 0.0 0.0
-         23.0 17.0 10.0 0.0 0.0 0.0 0.0 0.0
-         28.0 23.0 17.0 10.0 0.0 0.0 0.0 0.0
-         32.0 28.0 23.0 17.0 10.0 0.0 0.0 0.0
-         35.0 32.0 28.0 23.0 17.0 10.0 0.0 0.0
-         37.0 35.0 32.0 28.0 23.0 17.0 10.0 0.0
+         2.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+         3.0 2.0 0.0 0.0 0.0 0.0 0.0 0.0
+         4.0 3.0 2.0 0.0 0.0 0.0 0.0 0.0
+         5.0 4.0 3.0 2.0 0.0 0.0 0.0 0.0
+         5.0 5.0 4.0 3.0 2.0 0.0 0.0 0.0
+         6.0 5.0 5.0 4.0 3.0 2.0 0.0 0.0
+         7.0 6.0 5.0 5.0 4.0 3.0 2.0 0.0
 </constant>
         <constant cols="1" digits="2" name="tpsTpsAccelToRpmBins" rows="8" units="%">
          0.0
@@ -5168,7 +5204,6 @@
         <constant name="useCompensatedMap">"disabled"</constant>
         <constant name="useCustomSdLoggingProfile">"Full"</constant>
         <constant name="useEeprom">"no"</constant>
-        <constant name="useEngineStateMachine">"disabled"</constant>
         <constant name="useFixedBaroCorrFromMap">"no"</constant>
         <constant name="useFordRedundantPps">"no"</constant>
         <constant name="useFordRedundantTps">"no"</constant>
@@ -5817,8 +5852,8 @@
 </constant>
         <constant name="yesUnderstandLocking">"no"</constant>
     </page>
-    <versionInfo firmwareInfo="20261226" nPages="1" signature="rusEFI main.2026.12.27.mega100.605872503" version="5.0"/>
-    <bibliography author="rusEFI 20261226" writeDate="date"/>
+    <versionInfo firmwareInfo="20261227" nPages="1" signature="rusEFI main.2026.12.28.mega100.1767390012" version="5.0"/>
+    <bibliography author="rusEFI 20261227" writeDate="date"/>
     <settings/>
     <userComments/>
 </msq>
