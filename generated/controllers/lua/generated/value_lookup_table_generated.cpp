@@ -511,9 +511,6 @@ const ConfigParameter allParameters[] = {
 	{ 0x38047502, // useCltBasedRpmLimit
 		[]() -> float { return engineConfiguration->useCltBasedRpmLimit; },
 		[](float value) { engineConfiguration->useCltBasedRpmLimit = value != 0; } },
-	{ 0x380C80FE, // useEngineStateMachine
-		[]() -> float { return engineConfiguration->useEngineStateMachine; },
-		[](float value) { engineConfiguration->useEngineStateMachine = value != 0; } },
 	{ 0x384E5610, // mc33_hpfp_i_hold_off
 		[]() -> float { return engineConfiguration->mc33_hpfp_i_hold_off; },
 		[](float value) { engineConfiguration->mc33_hpfp_i_hold_off = static_cast<uint8_t>(value); } },
@@ -544,6 +541,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x3BA8D7F8, // dynoCarWheelTireWidthMm
 		[]() -> float { return config->dynoCarWheelTireWidthMm; },
 		[](float value) { config->dynoCarWheelTireWidthMm = static_cast<int16_t>(value); } },
+	{ 0x3C058383, // disableEwgWhenEngineStopped
+		[]() -> float { return engineConfiguration->disableEwgWhenEngineStopped; },
+		[](float value) { engineConfiguration->disableEwgWhenEngineStopped = value != 0; } },
 	{ 0x3C0BA76A, // speedometerPulsePerKm
 		[]() -> float { return engineConfiguration->speedometerPulsePerKm; },
 		[](float value) { engineConfiguration->speedometerPulsePerKm = static_cast<uint16_t>(value); } },
