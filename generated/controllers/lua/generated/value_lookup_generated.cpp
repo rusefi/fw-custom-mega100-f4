@@ -910,6 +910,9 @@ float getConfigValueByHash(const int hash) {
 // skippedWheelOnCam
 		case 1538579992:
 			return engineConfiguration->skippedWheelOnCam;
+// torqueReductionAutomatic
+		case -1073756455:
+			return engineConfiguration->torqueReductionAutomatic;
 // etbNeutralPosition
 		case 1664668368:
 			return engineConfiguration->etbNeutralPosition;
@@ -1969,6 +1972,9 @@ float getConfigValueByHash(const int hash) {
 // useCustomSdLoggingProfile
 		case -451785476:
 			return engineConfiguration->useCustomSdLoggingProfile;
+// stepperFlipDirection
+		case 831059732:
+			return engineConfiguration->stepperFlipDirection;
 // malfunctionIndicatorKeyOnDisabled
 		case 1779985888:
 			return engineConfiguration->malfunctionIndicatorKeyOnDisabled;
@@ -1984,6 +1990,9 @@ float getConfigValueByHash(const int hash) {
 // transmissionSlipRpmSourceIsInputShaftSpeed
 		case -1388601766:
 			return engineConfiguration->transmissionSlipRpmSourceIsInputShaftSpeed;
+// purple8hpEnabled
+		case 221055640:
+			return engineConfiguration->purple8hpEnabled;
 // nitrousLuaGaugeArmingValue
 		case -1760115393:
 			return engineConfiguration->nitrousLuaGaugeArmingValue;
@@ -2140,6 +2149,9 @@ float getConfigValueByHash(const int hash) {
 // dwellDutyPercent
 		case -238882060:
 			return engineConfiguration->dwellDutyPercent;
+// purple8hpBaseAddress
+		case 2071004174:
+			return engineConfiguration->purple8hpBaseAddress;
 // idleParkNeutralOffset
 		case 1550171219:
 			return engineConfiguration->idleParkNeutralOffset;
@@ -2482,6 +2494,18 @@ float getConfigValueByHash(const int hash) {
 // sdLoggingSchemaId
 		case -1779087295:
 			return config->sdLoggingSchemaId;
+// brakePressure.v1
+		case -107961352:
+			return config->brakePressure.v1;
+// brakePressure.value1
+		case -598495233:
+			return config->brakePressure.value1;
+// brakePressure.v2
+		case -107961351:
+			return config->brakePressure.v2;
+// brakePressure.value2
+		case -598495232:
+			return config->brakePressure.value2;
 	}
 	return static_cast<float>(EFI_ERROR_CODE);
 }
@@ -4000,6 +4024,11 @@ bool setConfigValueByName(const char *name, float value) {
 		case 1538579992:
 	{
 		engineConfiguration->skippedWheelOnCam = (int)value;
+		return 1;
+	}
+		case -1073756455:
+	{
+		engineConfiguration->torqueReductionAutomatic = (int)value;
 		return 1;
 	}
 		case 1664668368:
@@ -5767,6 +5796,11 @@ bool setConfigValueByName(const char *name, float value) {
 		engineConfiguration->useCustomSdLoggingProfile = (int)value;
 		return 1;
 	}
+		case 831059732:
+	{
+		engineConfiguration->stepperFlipDirection = (int)value;
+		return 1;
+	}
 		case 1779985888:
 	{
 		engineConfiguration->malfunctionIndicatorKeyOnDisabled = (int)value;
@@ -5790,6 +5824,11 @@ bool setConfigValueByName(const char *name, float value) {
 		case -1388601766:
 	{
 		engineConfiguration->transmissionSlipRpmSourceIsInputShaftSpeed = (int)value;
+		return 1;
+	}
+		case 221055640:
+	{
+		engineConfiguration->purple8hpEnabled = (int)value;
 		return 1;
 	}
 		case -1760115393:
@@ -6050,6 +6089,11 @@ bool setConfigValueByName(const char *name, float value) {
 		case -238882060:
 	{
 		engineConfiguration->dwellDutyPercent = (int)value;
+		return 1;
+	}
+		case 2071004174:
+	{
+		engineConfiguration->purple8hpBaseAddress = (int)value;
 		return 1;
 	}
 		case 1550171219:
@@ -6620,6 +6664,26 @@ bool setConfigValueByName(const char *name, float value) {
 		case -1779087295:
 	{
 		config->sdLoggingSchemaId = (int)value;
+		return 1;
+	}
+		case -107961352:
+	{
+		config->brakePressure.v1 = value;
+		return 1;
+	}
+		case -598495233:
+	{
+		config->brakePressure.value1 = value;
+		return 1;
+	}
+		case -107961351:
+	{
+		config->brakePressure.v2 = value;
+		return 1;
+	}
+		case -598495232:
+	{
+		config->brakePressure.value2 = value;
 		return 1;
 	}
 	}

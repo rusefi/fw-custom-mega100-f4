@@ -79,9 +79,9 @@ float getOutputValueByHash(const int hash) {
 // sd_active_rd
 		case 1301677708:
 			return engine->outputChannels.sd_active_rd;
-// isMapValid
-		case 43183663:
-			return engine->outputChannels.isMapValid;
+// instantMAPValueValid
+		case -18928239:
+			return engine->outputChannels.instantMAPValueValid;
 // triggerPageRefreshFlag
 		case -1708884225:
 			return engine->outputChannels.triggerPageRefreshFlag;
@@ -856,9 +856,9 @@ float getOutputValueByHash(const int hash) {
 // dashParkingBrake
 		case -1638049706:
 			return engine->outputChannels.dashParkingBrake;
-// transmissionSlipValid
-		case -15013385:
-			return engine->outputChannels.transmissionSlipValid;
+// transmissionSlipPercentValid
+		case 2048488:
+			return engine->outputChannels.transmissionSlipPercentValid;
 // outputShaftSpeed
 		case 1934602685:
 			return engine->outputChannels.outputShaftSpeed;
@@ -964,6 +964,144 @@ float getOutputValueByHash(const int hash) {
 // irqLoad
 		case -1467445455:
 			return engine->outputChannels.irqLoad;
+// rawBrakePressure
+		case -1963054131:
+			return engine->outputChannels.rawBrakePressure;
+// acPressureValid
+		case -555352782:
+			return engine->outputChannels.acPressureValid;
+// throttlePedalPositionValid
+		case 2020325542:
+			return engine->outputChannels.throttlePedalPositionValid;
+// ambientTempValid
+		case 1699033483:
+			return engine->outputChannels.ambientTempValid;
+// baroPressureValid
+		case 860423794:
+			return engine->outputChannels.baroPressureValid;
+// VBattValid
+		case 665450006:
+			return engine->outputChannels.VBattValid;
+// compressorDischargePressureValid
+		case -1403211931:
+			return engine->outputChannels.compressorDischargePressureValid;
+// compressorDischargeTempValid
+		case -35630750:
+			return engine->outputChannels.compressorDischargeTempValid;
+// egt1Valid
+		case 1374710374:
+			return engine->outputChannels.egt1Valid;
+// egt2Valid
+		case 1413845767:
+			return engine->outputChannels.egt2Valid;
+// egt3Valid
+		case 1452981160:
+			return engine->outputChannels.egt3Valid;
+// egt4Valid
+		case 1492116553:
+			return engine->outputChannels.egt4Valid;
+// egt5Valid
+		case 1531251946:
+			return engine->outputChannels.egt5Valid;
+// egt6Valid
+		case 1570387339:
+			return engine->outputChannels.egt6Valid;
+// egt7Valid
+		case 1609522732:
+			return engine->outputChannels.egt7Valid;
+// egt8Valid
+		case 1648658125:
+			return engine->outputChannels.egt8Valid;
+// flexPercentValid
+		case 1401068661:
+			return engine->outputChannels.flexPercentValid;
+// fuelTankLevelValid
+		case -1313771417:
+			return engine->outputChannels.fuelTankLevelValid;
+// highFuelPressureValid
+		case -387163494:
+			return engine->outputChannels.highFuelPressureValid;
+// lowFuelPressureValid
+		case 546054828:
+			return engine->outputChannels.lowFuelPressureValid;
+// fuelTempValid
+		case -1865174057:
+			return engine->outputChannels.fuelTempValid;
+// idlePositionSensorValid
+		case 1269816930:
+			return engine->outputChannels.idlePositionSensorValid;
+// VIgnValid
+		case -1941099063:
+			return engine->outputChannels.VIgnValid;
+// ISSValueValid
+		case -1354809183:
+			return engine->outputChannels.ISSValueValid;
+// lambdaValueValid
+		case -729543853:
+			return engine->outputChannels.lambdaValueValid;
+// lambdaValue2Valid
+		case -941837531:
+			return engine->outputChannels.lambdaValue2Valid;
+// mafMeasuredValid
+		case -1590981377:
+			return engine->outputChannels.mafMeasuredValid;
+// mafMeasured2Valid
+		case 695495249:
+			return engine->outputChannels.mafMeasured2Valid;
+// MAPValueValid
+		case -343362032:
+			return engine->outputChannels.MAPValueValid;
+// oilPressureValid
+		case 2115316498:
+			return engine->outputChannels.oilPressureValid;
+// oilTempValid
+		case -866386289:
+			return engine->outputChannels.oilTempValid;
+// outputShaftSpeedValid
+		case 2134091117:
+			return engine->outputChannels.outputShaftSpeedValid;
+// RPMValueValid
+		case -963625343:
+			return engine->outputChannels.RPMValueValid;
+// SmoothedAFRValueValid
+		case 1970592782:
+			return engine->outputChannels.SmoothedAFRValueValid;
+// SmoothedAFRValue2Valid
+		case -2031641792:
+			return engine->outputChannels.SmoothedAFRValue2Valid;
+// throttleInletPressureValid
+		case -922871072:
+			return engine->outputChannels.throttleInletPressureValid;
+// TPSValueValid
+		case -2055565047:
+			return engine->outputChannels.TPSValueValid;
+// TPS2ValueValid
+		case 1993555771:
+			return engine->outputChannels.TPS2ValueValid;
+// turboSpeedValid
+		case -532569646:
+			return engine->outputChannels.turboSpeedValid;
+// vehicleSpeedKphValid
+		case -1508647031:
+			return engine->outputChannels.vehicleSpeedKphValid;
+// wastegatePositionSensorValid
+		case 340950249:
+			return engine->outputChannels.wastegatePositionSensorValid;
+// wheelSlipRatioValid
+		case -414846559:
+			return engine->outputChannels.wheelSlipRatioValid;
+// vvtPositionB1IValid
+		case 707286758:
+			return engine->outputChannels.vvtPositionB1IValid;
+// vvtPositionB1EValid
+		case 550745186:
+			return engine->outputChannels.vvtPositionB1EValid;
+// vvtPositionB2IValid
+		case 1998754727:
+			return engine->outputChannels.vvtPositionB2IValid;
+// vvtPositionB2EValid
+		case 1842213155:
+			return engine->outputChannels.vvtPositionB2EValid;
 // baseDwell
 		case -1777838088:
 			return engine->ignitionState.baseDwell;
@@ -1294,6 +1432,12 @@ float getOutputValueByHash(const int hash) {
 // clutchDownState
 		case 724244513:
 			return engine->engineState.clutchDownState;
+// brakePressureValid
+		case -1521095885:
+			return engine->engineState.brakePressureValid;
+// brakeTorqueRequestValid
+		case 2106924323:
+			return engine->engineState.brakeTorqueRequestValid;
 // startStopStateToggleCounter
 		case -960645892:
 			return engine->engineState.startStopStateToggleCounter;
@@ -1342,6 +1486,12 @@ float getOutputValueByHash(const int hash) {
 // dwellActualRatio
 		case -175046954:
 			return (engine->engineState.dwellActualRatio + -1.0f) * 100.0f;
+// brakePressure
+		case 1637336003:
+			return engine->engineState.brakePressure;
+// brakeTorqueRequest
+		case 841220019:
+			return engine->engineState.brakeTorqueRequest;
 // tpsFrom
 		case -222310512:
 			return engine->module<TpsAccelEnrichment>()->tpsFrom;
@@ -1423,9 +1573,6 @@ float getOutputValueByHash(const int hash) {
 // luaGhostCamState
 		case -997382274:
 			return engine->module<GhostCam>()->luaGhostCamState;
-// engineSmEnabled
-		case -1253164602:
-			return engine->module<EngineStateMachine>()->engineSmEnabled;
 // engineSmIsOff
 		case -193409774:
 			return engine->module<EngineStateMachine>()->engineSmIsOff;
@@ -1541,6 +1688,44 @@ float getOutputValueByHash(const int hash) {
 // timingALSSkip
 		case 868280388:
 			return static_cast<antilag_system_state_s&>(engine->antilagController).timingALSSkip;
+#endif
+#if EFI_CAN_SUPPORT || EFI_UNIT_TEST
+// transmissionTorqueRequest
+		case 514060248:
+			return engine->module<Purple8hpGateway>()->transmissionTorqueRequest;
+// transmissionGear
+		case 184992942:
+			return engine->module<Purple8hpGateway>()->transmissionGear;
+// transmissionTargetGear
+		case 1482393621:
+			return engine->module<Purple8hpGateway>()->transmissionTargetGear;
+// transmissionSelector
+		case 824257616:
+			return engine->module<Purple8hpGateway>()->transmissionSelector;
+// transmissionShiftActive
+		case 1278182761:
+			return engine->module<Purple8hpGateway>()->transmissionShiftActive;
+// transmissionShiftDirection
+		case 492855950:
+			return engine->module<Purple8hpGateway>()->transmissionShiftDirection;
+// transmissionTorqueMode
+		case -583621292:
+			return engine->module<Purple8hpGateway>()->transmissionTorqueMode;
+// transmissionInputRpm
+		case -1243974930:
+			return engine->module<Purple8hpGateway>()->transmissionInputRpm;
+// transmissionOutputRpm
+		case -902649009:
+			return engine->module<Purple8hpGateway>()->transmissionOutputRpm;
+// transmissionOilTemperature
+		case -458043839:
+			return engine->module<Purple8hpGateway>()->transmissionOilTemperature;
+// transmissionConverterLock
+		case 698931536:
+			return engine->module<Purple8hpGateway>()->transmissionConverterLock;
+// transmissionFanRequest
+		case -1118681299:
+			return engine->module<Purple8hpGateway>()->transmissionFanRequest;
 #endif
 #if EFI_ENGINE_CONTROL
 // totalFuelCorrection

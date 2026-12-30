@@ -160,6 +160,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x0D2787B8, // dynoCarGearFinalDrive
 		[]() -> float { return config->dynoCarGearFinalDrive; },
 		[](float value) { config->dynoCarGearFinalDrive = value; } },
+	{ 0x0D2D0A98, // purple8hpEnabled
+		[]() -> float { return engineConfiguration->purple8hpEnabled; },
+		[](float value) { engineConfiguration->purple8hpEnabled = value != 0; } },
 	{ 0x0D58D771, // launchCorrectionsEndRpm
 		[]() -> float { return engineConfiguration->launchCorrectionsEndRpm; },
 		[](float value) { engineConfiguration->launchCorrectionsEndRpm = static_cast<uint16_t>(value); } },
@@ -448,6 +451,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x2FABF3C7, // alternatorPwmFrequency
 		[]() -> float { return engineConfiguration->alternatorPwmFrequency; },
 		[](float value) { engineConfiguration->alternatorPwmFrequency = static_cast<int>(value); } },
+	{ 0x3188F714, // stepperFlipDirection
+		[]() -> float { return engineConfiguration->stepperFlipDirection; },
+		[](float value) { engineConfiguration->stepperFlipDirection = value != 0; } },
 	{ 0x32098D0B, // useRawOutputToDriveIdleStepper
 		[]() -> float { return engineConfiguration->useRawOutputToDriveIdleStepper; },
 		[](float value) { engineConfiguration->useRawOutputToDriveIdleStepper = value != 0; } },
@@ -976,6 +982,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x6A13E74D, // analogInputDividerCoefficient
 		[]() -> float { return engineConfiguration->analogInputDividerCoefficient; },
 		[](float value) { engineConfiguration->analogInputDividerCoefficient = value; } },
+	{ 0x6A186DE0, // malfunctionIndicatorKeyOnDisabled
+		[]() -> float { return engineConfiguration->malfunctionIndicatorKeyOnDisabled; },
+		[](float value) { engineConfiguration->malfunctionIndicatorKeyOnDisabled = value != 0; } },
 	{ 0x6D139D71, // ALSMaxDuration
 		[]() -> float { return engineConfiguration->ALSMaxDuration; },
 		[](float value) { engineConfiguration->ALSMaxDuration = static_cast<int16_t>(value); } },
@@ -1099,6 +1108,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x7B6CCD27, // airByRpmTaper
 		[]() -> float { return engineConfiguration->airByRpmTaper; },
 		[](float value) { engineConfiguration->airByRpmTaper = value; } },
+	{ 0x7B71040E, // purple8hpBaseAddress
+		[]() -> float { return engineConfiguration->purple8hpBaseAddress; },
+		[](float value) { engineConfiguration->purple8hpBaseAddress = static_cast<uint16_t>(value); } },
 	{ 0x7B719661, // crankingTimingAngle
 		[]() -> float { return engineConfiguration->crankingTimingAngle; },
 		[](float value) { engineConfiguration->crankingTimingAngle = value; } },
@@ -1813,6 +1825,9 @@ const ConfigParameter allParameters[] = {
 	{ 0xBFF60FF8, // multisparkEnable
 		[]() -> float { return engineConfiguration->multisparkEnable; },
 		[](float value) { engineConfiguration->multisparkEnable = value != 0; } },
+	{ 0xBFFFC6D9, // torqueReductionAutomatic
+		[]() -> float { return engineConfiguration->torqueReductionAutomatic; },
+		[](float value) { engineConfiguration->torqueReductionAutomatic = value != 0; } },
 	{ 0xC0081C0D, // verboseCan
 		[]() -> float { return engineConfiguration->verboseCan; },
 		[](float value) { engineConfiguration->verboseCan = value != 0; } },
@@ -2113,6 +2128,12 @@ const ConfigParameter allParameters[] = {
 	{ 0xDC46D153, // tChargeMaxRpmMinTps
 		[]() -> float { return engineConfiguration->tChargeMaxRpmMinTps; },
 		[](float value) { engineConfiguration->tChargeMaxRpmMinTps = value; } },
+	{ 0xDC53AFFF, // brakePressure.value1
+		[]() -> float { return config->brakePressure.value1; },
+		[](float value) { config->brakePressure.value1 = value; } },
+	{ 0xDC53B000, // brakePressure.value2
+		[]() -> float { return config->brakePressure.value2; },
+		[](float value) { config->brakePressure.value2 = value; } },
 	{ 0xDCD9B9B2, // ignitionDwellForCrankingMs
 		[]() -> float { return engineConfiguration->ignitionDwellForCrankingMs; },
 		[](float value) { engineConfiguration->ignitionDwellForCrankingMs = value; } },
@@ -2392,6 +2413,12 @@ const ConfigParameter allParameters[] = {
 	{ 0xF7F2A3CF, // ltitIgnitionOnDelay
 		[]() -> float { return engineConfiguration->ltitIgnitionOnDelay; },
 		[](float value) { engineConfiguration->ltitIgnitionOnDelay = static_cast<uint8_t>(value); } },
+	{ 0xF990A3F8, // brakePressure.v1
+		[]() -> float { return config->brakePressure.v1; },
+		[](float value) { config->brakePressure.v1 = value; } },
+	{ 0xF990A3F9, // brakePressure.v2
+		[]() -> float { return config->brakePressure.v2; },
+		[](float value) { config->brakePressure.v2 = value; } },
 	{ 0xF9A7E2C3, // knockFuelTrim
 		[]() -> float { return engineConfiguration->knockFuelTrim; },
 		[](float value) { engineConfiguration->knockFuelTrim = static_cast<uint8_t>(value); } },

@@ -904,6 +904,9 @@ In this mode only trigger events go into engine sniffer and not coils/injectors 
 ### skippedWheelOnCam
 Where is your primary skipped wheel located?
 
+### torqueReductionAutomatic
+Manual uses the configured shift trigger. Automatic uses torque reduction requests from the Purple 8HP gateway and the spark efficiency curves.
+
 ### etbNeutralPosition
 Expected neutral position
 
@@ -1169,7 +1172,7 @@ See Over/Undervoltage Shutdown/Retry bit in documentation
 
 
 ### enableExtendedCanBroadcast
-Send out board statistics
+Send out board verbose statistics. Base CANID 0x770000
 
 ### luaCanRxWorkaround
 global_can_data performance hack
@@ -1963,6 +1966,9 @@ Include CAN bus in trace using Elmue SLCAN prefixes (CAN1: none, CAN2: &, CAN3: 
 ### useCustomSdLoggingProfile
 
 
+### stepperFlipDirection
+Stepper idle: which end of travel the valve parks at. Normal: step 0 (the parking end) is 0% idle position. Flipped: step 0 is 100% idle position, so the valve parks fully open. Set the direction pin mode so that parking moves toward the end that is safe to push against.
+
 ### malfunctionIndicatorKeyOnDisabled
 Check engine light with the key on and the engine stopped. On: lit, to show that the light works. Off: stays dark. Active error codes are shown either way.
 
@@ -1977,6 +1983,9 @@ Compare the selected Slip RPM Source with expected RPM for the detected gear. Re
 
 ### transmissionSlipRpmSourceIsInputShaftSpeed
 Input Shaft Speed measures internal gearbox slip. Engine RPM also includes clutch or torque-converter slip. Accurate gear ratios are required.
+
+### purple8hpEnabled
+Use the Purple 8HP gateway on the rusEFI CAN data bus. Requires rusEFI CAN broadcast and CAN read. Replaces both local shaft speed inputs.
 
 ### nitrousLuaGaugeArmingValue
 
@@ -2133,6 +2142,9 @@ Dwell Duty Mode: when enabled, ignores the RPM/voltage dwell tables and computes
 
 ### dwellDutyPercent
 Dwell Duty Mode: percentage of the inter-spark interval used as coil dwell time. 50 = half the interval between pulses (standard TFI target).
+
+### purple8hpBaseAddress
+Match Purple's rusEfiOutputBaseAddress. The next ID carries shaft speeds, oil temperature and converter status. IDs above 2047 use extended frames.
 
 ### idleParkNeutralOffset
 Signed idle position offset when Lua reports Park or Neutral via setParkNeutral(boolean). Negative values reduce opening, positive values increase it. Added to running open-loop idle, not target RPM. Zero disables the correction.
@@ -2474,5 +2486,17 @@ Release relief at or below target plus this value. Set below the engagement thre
 
 
 ### sdLoggingSchemaId
+
+
+### brakePressure.v1
+
+
+### brakePressure.value1
+
+
+### brakePressure.v2
+
+
+### brakePressure.value2
 
 

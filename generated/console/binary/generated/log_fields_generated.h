@@ -477,6 +477,52 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(engine->outputChannels.rawFlexFreq), "RAW: rawFlexFreq", "", 0},
 	{MLG_SOURCE(engine->outputChannels.cpuLoad), "CPU load", "%", 1},
 	{MLG_SOURCE(engine->outputChannels.irqLoad), "IRQ load", "%", 1},
+	{MLG_SOURCE(engine->outputChannels.rawBrakePressure), "Brake pressure voltage", "V", 3},
+	{MLG_SOURCE(engine->outputChannels), 920, 0, "Valid: AcPressure", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 1, "Valid: AcceleratorPedal", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 2, "Valid: AmbientTemperature", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 3, "Valid: BarometricPressure", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 4, "Valid: BatteryVoltage", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 5, "Valid: CompressorDischargePressure", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 6, "Valid: Compressor discharge temp", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 7, "Valid: EGT1", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 8, "Valid: EGT2", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 9, "Valid: EGT3", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 10, "Valid: EGT4", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 11, "Valid: EGT5", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 12, "Valid: EGT6", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 13, "Valid: EGT7", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 14, "Valid: EGT8", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 15, "Valid: FuelEthanolPercent", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 16, "Valid: FuelLevel", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 17, "Valid: FuelPressureHigh", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 18, "Valid: FuelPressureLow", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 19, "Valid: FuelTemperature", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 20, "Valid: IdlePosition", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 21, "Valid: IgnKeyVoltage", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 22, "Valid: InputShaftSpeed", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 23, "Valid: Lambda1", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 24, "Valid: Lambda2", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 25, "Valid: Maf", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 26, "Valid: Maf2", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 27, "Valid: Map", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 28, "Valid: OilPressure", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 29, "Valid: OilTemperature", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 30, "Valid: OutputShaftSpeed", ""},
+	{MLG_SOURCE(engine->outputChannels), 920, 31, "Valid: Rpm", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 0, "Valid: SmoothedLambda1", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 1, "Valid: SmoothedLambda2", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 2, "Valid: ThrottleInletPressure", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 3, "Valid: Tps1", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 4, "Valid: Tps2", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 5, "Valid: TurbochargerSpeed", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 6, "Valid: VehicleSpeed", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 7, "Valid: WastegatePosition", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 8, "Valid: WheelSlipRatio", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 9, "Valid: VvtB1I", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 10, "Valid: VvtB1E", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 11, "Valid: VvtB2I", ""},
+	{MLG_SOURCE(engine->outputChannels), 924, 12, "Valid: VvtB2E", ""},
 	{MLG_SOURCE(engine->ignitionState.baseDwell), "Ignition: base dwell", "ms", 1, "Timing"},
 	{MLG_SOURCE(engine->ignitionState.sparkDwell), "Ignition: coil charge time", "ms", 1, "Timing"},
 	{MLG_SOURCE(engine->ignitionState.dwellDurationAngle), "Ignition: dwell duration", "deg", 1, "Timing"},
@@ -627,6 +673,8 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(engine->engineState), 96, 8, "luaDigitalState2", ""},
 	{MLG_SOURCE(engine->engineState), 96, 9, "luaDigitalState3", ""},
 	{MLG_SOURCE(engine->engineState), 96, 10, "Clutch: down", ""},
+	{MLG_SOURCE(engine->engineState), 96, 11, "Brake pressure valid", ""},
+	{MLG_SOURCE(engine->engineState), 96, 12, "Brake torque request valid", ""},
 	{MLG_SOURCE(engine->engineState.startStopStateToggleCounter), "startStopStateToggleCounter", "", 0},
 	{MLG_SOURCE(engine->engineState.currentVe), "Fuel: VE", "%", 1},
 	{MLG_SOURCE(engine->engineState.luaSoftSparkSkip), "luaSoftSparkSkip", "", 0},
@@ -645,6 +693,8 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(engine->engineState.dwellActualRatio), "Ignition: Dwell deviation", "%", 1, "none", 100.0f, -1.0f},
 	{MLG_SOURCE(engine->engineState.stftCorrection[0]), "STFT: Bank 1", "%", 1, "none", 100.0f, -1.0f},
 	{MLG_SOURCE(engine->engineState.stftCorrection[1]), "STFT: Bank 2", "%", 1, "none", 100.0f, -1.0f},
+	{MLG_SOURCE(engine->engineState.brakePressure), "Brake pressure", "kPa", 0},
+	{MLG_SOURCE(engine->engineState.brakeTorqueRequest), "Requested brake torque", "Nm", 1},
 	{MLG_SOURCE(static_cast<tps_accel_state_s&>(*engine->module<TpsAccelEnrichment>()).tpsFrom), "Fuel: TPS AE: from", "", 0},
 	{MLG_SOURCE(static_cast<tps_accel_state_s&>(*engine->module<TpsAccelEnrichment>()).tpsTo), "Fuel: TPS AE: to", "", 0},
 	{MLG_SOURCE(static_cast<tps_accel_state_s&>(*engine->module<TpsAccelEnrichment>()).deltaTps), "Fuel: TPS AE: change", "", 0},
@@ -711,6 +761,20 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(static_cast<antilag_system_state_s&>(engine->antilagController).fuelALSCorrection), "ALS: fuelALSCorrection", "", 0},
 	{MLG_SOURCE(static_cast<antilag_system_state_s&>(engine->antilagController).timingALSCorrection), "ALS: timingALSCorrection", "deg", 2},
 	{MLG_SOURCE(static_cast<antilag_system_state_s&>(engine->antilagController).timingALSSkip), "ALS: timingALSSkip", "deg", 2},
+#endif
+#if EFI_CAN_SUPPORT || EFI_UNIT_TEST
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionTorqueRequest), "Purple 8HP: Torque request", "Nm", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionGear), "Purple 8HP: Current gear", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionTargetGear), "Purple 8HP: Target gear", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionSelector), "Purple 8HP: Selector", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionShiftActive), "Purple 8HP: Shift active", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionShiftDirection), "Purple 8HP: Shift direction", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionTorqueMode), "Purple 8HP: Torque mode", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionInputRpm), "Purple 8HP: Input shaft speed", "RPM", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionOutputRpm), "Purple 8HP: Output shaft speed", "RPM", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionOilTemperature), "Purple 8HP: Oil temperature", "deg C", 1},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionConverterLock), "Purple 8HP: Converter lock state", "", 0},
+	{MLG_SOURCE(static_cast<purple_8hp_state_s&>(*engine->module<Purple8hpGateway>()).transmissionFanRequest), "Purple 8HP: Fan request", "", 0},
 #endif
 #if EFI_ENGINE_CONTROL
 	{MLG_SOURCE(engine->fuelComputer.totalFuelCorrection), "Fuel: Total correction", "mult", 2, "Fuel: math"},
@@ -1080,84 +1144,87 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(static_cast<live_data_rotational_idle_s&>(engine->rotationalIdleController)), 0, 5, "Rot Idle: tps too high", ""},
 #endif
 };
-static_assert(1031 <= SD_LOGGING_FIELD_MASK_SIZE * 8, "SD logging mask capacity exceeded");
-static constexpr uint32_t sdLoggingSchemaId = 2130001282;
+static_assert(1093 <= SD_LOGGING_FIELD_MASK_SIZE * 8, "SD logging mask capacity exceeded");
+static constexpr uint32_t sdLoggingSchemaId = 1802638998;
 static constexpr SdLoggingRange sdLoggingRanges[] = { {UINT16_MAX, 1},
 {0, 32},
 {UINT16_MAX, 1},
-{33, 438},
-{487, 58},
-{643, 128},
-{934, 3},
-{1001, 30},
+{33, 484},
+{533, 58},
+{689, 132},
+{984, 3},
+{1051, 30},
 #if EFI_ANTILAG_SYSTEM && FULL_SD_LOGS
-{591, 14},
+{637, 14},
+#endif
+#if EFI_CAN_SUPPORT || EFI_UNIT_TEST
+{1081, 12},
 #endif
 #if EFI_ENGINE_CONTROL
-{471, 16},
-{545, 3},
-{850, 2},
-{971, 7},
-{990, 1},
+{517, 16},
+{591, 3},
+{900, 2},
+{1021, 7},
+{1040, 1},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_BOOST_CONTROL
-{605, 19},
+{651, 19},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_LAUNCH_CONTROL
-{635, 8},
+{681, 8},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_MISFIRE_DETECTION
-{854, 8},
+{904, 8},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_SHAFT_POSITION_INPUT
-{943, 3},
+{993, 3},
 #endif
 #if EFI_HPFP && EFI_ENGINE_CONTROL
-{548, 14},
+{594, 14},
 #endif
 #if EFI_IDLE_CONTROL
-{852, 2},
-{862, 30},
+{902, 2},
+{912, 30},
 #endif
 #if EFI_LAUNCH_CONTROL
-{566, 25},
-{991, 10},
+{612, 25},
+{1041, 10},
 #endif
 #if EFI_LTFT_CONTROL
-{958, 13},
+{1008, 13},
 #endif
 #if EFI_PROD_CODE && (BOARD_ADS7128_COUNT > 0)
-{950, 8},
+{1000, 8},
 #endif
 #if EFI_PROD_CODE && (BOARD_MC33810_COUNT > 0)
-{946, 4},
+{996, 4},
 #endif
 #if EFI_PROD_CODE && EFI_ELECTRONIC_THROTTLE_BODY && FULL_SD_LOGS
-{892, 42},
+{942, 42},
 #endif
 #if EFI_PROD_CODE && EFI_IDLE_CONTROL
-{562, 4},
+{608, 4},
 #endif
 #if EFI_SENT_SUPPORT
-{937, 3},
+{987, 3},
 #endif
 #if EFI_SHAFT_POSITION_INPUT
-{771, 25},
-{846, 4},
+{821, 25},
+{896, 4},
 #endif
 #if EFI_SHAFT_POSITION_INPUT && FULL_SD_LOGS
-{796, 50},
+{846, 50},
 #endif
 #if EFI_VVT_PID
-{940, 3},
+{990, 3},
 #endif
 #if FULL_SD_LOGS
-{624, 11},
+{670, 11},
 #endif
 #if MODULE_VVL_CONTROLLER
-{978, 6},
+{1028, 6},
 #endif
 #if ROTATIONAL_IDLE_CONTROLLER
-{984, 6},
+{1034, 6},
 #endif
 };
