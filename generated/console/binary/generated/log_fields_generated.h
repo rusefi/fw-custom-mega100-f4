@@ -106,13 +106,14 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(engine->outputChannels.recentErrorCode[5]), "Warning code 6", "error", 0},
 	{MLG_SOURCE(engine->outputChannels.recentErrorCode[6]), "Warning code 7", "error", 0},
 	{MLG_SOURCE(engine->outputChannels.recentErrorCode[7]), "Warning code 8", "error", 0},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField1), "debugFloatField1", "val", 3},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField2), "debugFloatField2", "val", 3},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField3), "debugFloatField3", "val", 3},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField4), "debugFloatField4", "val", 3},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField5), "debugFloatField5", "val", 3},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField6), "debugFloatField6", "val", 3},
-	{MLG_SOURCE(engine->outputChannels.debugFloatField7), "debugFloatField7", "val", 3},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerDuty[0]), "Logic analyzer duty 1", "%", 2},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerDuty[1]), "Logic analyzer duty 2", "%", 2},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerDuty[2]), "Logic analyzer duty 3", "%", 2},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerDuty[3]), "Logic analyzer duty 4", "%", 2},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerFrequency[0]), "Logic analyzer frequency 1", "Hz", 0},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerFrequency[1]), "Logic analyzer frequency 2", "Hz", 0},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerFrequency[2]), "Logic analyzer frequency 3", "Hz", 0},
+	{MLG_SOURCE(engine->outputChannels.logicAnalyzerFrequency[3]), "Logic analyzer frequency 4", "Hz", 0},
 	{MLG_SOURCE(engine->outputChannels.debugIntField1), "debugIntField1", "val", 0},
 	{MLG_SOURCE(engine->outputChannels.debugIntField2), "debugIntField2", "val", 0},
 	{MLG_SOURCE(engine->outputChannels.debugIntField3), "debugIntField3", "val", 0},
@@ -298,38 +299,38 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(engine->outputChannels.targetAfrBlendYAxis[1]), "targetAfrBlendYAxis 2", "", 1},
 	{MLG_SOURCE(engine->outputChannels.actualLastInjectionStage2), "Fuel: Last inj pulse width stg 2", "ms", 3},
 	{MLG_SOURCE(engine->outputChannels.testBenchIter), "testBenchIter", "count", 0},
-	{MLG_SOURCE(engine->outputChannels), 628, 0, "coilState1", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 1, "coilState2", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 2, "coilState3", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 3, "coilState4", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 4, "coilState5", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 5, "coilState6", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 6, "coilState7", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 7, "coilState8", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 8, "coilState9", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 9, "coilState10", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 10, "coilState11", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 11, "coilState12", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 12, "injectorState1", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 13, "injectorState2", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 14, "injectorState3", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 15, "injectorState4", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 16, "injectorState5", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 17, "injectorState6", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 18, "injectorState7", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 19, "injectorState8", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 20, "injectorState9", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 21, "injectorState10", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 22, "injectorState11", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 23, "injectorState12", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 24, "triggerChannel1", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 25, "triggerChannel2", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 26, "bank 1 intake cam input", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 27, "bank 1 exhaust cam input", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 28, "bank 2 intake cam input", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 29, "bank 2 exhaust cam input", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 30, "AE: Map Prediction Active", ""},
-	{MLG_SOURCE(engine->outputChannels), 628, 31, "Error: Flex", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 0, "coilState1", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 1, "coilState2", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 2, "coilState3", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 3, "coilState4", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 4, "coilState5", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 5, "coilState6", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 6, "coilState7", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 7, "coilState8", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 8, "coilState9", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 9, "coilState10", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 10, "coilState11", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 11, "coilState12", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 12, "injectorState1", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 13, "injectorState2", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 14, "injectorState3", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 15, "injectorState4", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 16, "injectorState5", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 17, "injectorState6", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 18, "injectorState7", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 19, "injectorState8", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 20, "injectorState9", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 21, "injectorState10", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 22, "injectorState11", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 23, "injectorState12", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 24, "triggerChannel1", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 25, "triggerChannel2", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 26, "bank 1 intake cam input", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 27, "bank 1 exhaust cam input", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 28, "bank 2 intake cam input", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 29, "bank 2 exhaust cam input", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 30, "AE: Map Prediction Active", ""},
+	{MLG_SOURCE(engine->outputChannels), 624, 31, "Error: Flex", ""},
 	{MLG_SOURCE(engine->outputChannels.outputRequestPeriod), "outputRequestPeriod", "", 0},
 	{MLG_SOURCE(engine->outputChannels.mapFast), "mapFast", "", 0},
 	{MLG_SOURCE(engine->outputChannels.luaGauges[0]), "Lua: Gauge 1", "value", 3},
@@ -746,6 +747,11 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(static_cast<wot_enrichment_state_s&>(*engine->module<WotEnrichment>())), 0, 0, "WOT Enrichment: active", ""},
 	{MLG_SOURCE(static_cast<wot_enrichment_state_s&>(*engine->module<WotEnrichment>()).wotEnrichmentTimer), "WOT Enrichment: time at WOT", "s", 1},
 	{MLG_SOURCE(static_cast<wot_enrichment_state_s&>(*engine->module<WotEnrichment>()).wotEnrichmentAfrAdder), "WOT Enrichment: AFR adder", "afr", 2},
+	{MLG_SOURCE(static_cast<torque_estimator_state_s&>(*engine->module<TorqueEstimator>()).indicatedTorque), "Torque: Indicated torque", "Nm", 1},
+	{MLG_SOURCE(static_cast<torque_estimator_state_s&>(*engine->module<TorqueEstimator>()).adjustedTorque), "Torque: Adjusted torque", "Nm", 1},
+	{MLG_SOURCE(static_cast<torque_estimator_state_s&>(*engine->module<TorqueEstimator>()).mechanicalTorqueLoss), "Torque: Mechanical loss", "Nm", 1},
+	{MLG_SOURCE(static_cast<torque_estimator_state_s&>(*engine->module<TorqueEstimator>()).sparkEfficiency), "Torque: Spark efficiency", "%", 1, "none", 100.0f},
+	{MLG_SOURCE(static_cast<torque_estimator_state_s&>(*engine->module<TorqueEstimator>()).cutEfficiency), "Torque: Cut efficiency", "%", 1, "none", 100.0f},
 #if EFI_ANTILAG_SYSTEM && FULL_SD_LOGS
 	{MLG_SOURCE(static_cast<antilag_system_state_s&>(engine->antilagController)), 0, 0, "ALS: isAntilagCondition", ""},
 	{MLG_SOURCE(static_cast<antilag_system_state_s&>(engine->antilagController)), 0, 1, "ALS: ALSMinRPMCondition", ""},
@@ -1144,87 +1150,88 @@ static LOG_FIELD_CONSTNESS_SPECIFIER_STORAGE MLG::Entries::Field fields[] = {
 	{MLG_SOURCE(static_cast<live_data_rotational_idle_s&>(engine->rotationalIdleController)), 0, 5, "Rot Idle: tps too high", ""},
 #endif
 };
-static_assert(1093 <= SD_LOGGING_FIELD_MASK_SIZE * 8, "SD logging mask capacity exceeded");
-static constexpr uint32_t sdLoggingSchemaId = 1802638998;
+static_assert(1099 <= SD_LOGGING_FIELD_MASK_SIZE * 8, "SD logging mask capacity exceeded");
+static constexpr uint32_t sdLoggingSchemaId = 1248468193;
 static constexpr SdLoggingRange sdLoggingRanges[] = { {UINT16_MAX, 1},
 {0, 32},
 {UINT16_MAX, 1},
-{33, 484},
-{533, 58},
-{689, 132},
-{984, 3},
-{1051, 30},
+{33, 485},
+{534, 58},
+{690, 132},
+{985, 3},
+{1052, 30},
+{1094, 5},
 #if EFI_ANTILAG_SYSTEM && FULL_SD_LOGS
-{637, 14},
+{638, 14},
 #endif
 #if EFI_CAN_SUPPORT || EFI_UNIT_TEST
-{1081, 12},
+{1082, 12},
 #endif
 #if EFI_ENGINE_CONTROL
-{517, 16},
-{591, 3},
-{900, 2},
-{1021, 7},
-{1040, 1},
+{518, 16},
+{592, 3},
+{901, 2},
+{1022, 7},
+{1041, 1},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_BOOST_CONTROL
-{651, 19},
+{652, 19},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_LAUNCH_CONTROL
-{681, 8},
+{682, 8},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_MISFIRE_DETECTION
-{904, 8},
+{905, 8},
 #endif
 #if EFI_ENGINE_CONTROL && EFI_SHAFT_POSITION_INPUT
-{993, 3},
+{994, 3},
 #endif
 #if EFI_HPFP && EFI_ENGINE_CONTROL
-{594, 14},
+{595, 14},
 #endif
 #if EFI_IDLE_CONTROL
-{902, 2},
-{912, 30},
+{903, 2},
+{913, 30},
 #endif
 #if EFI_LAUNCH_CONTROL
-{612, 25},
-{1041, 10},
+{613, 25},
+{1042, 10},
 #endif
 #if EFI_LTFT_CONTROL
-{1008, 13},
+{1009, 13},
 #endif
 #if EFI_PROD_CODE && (BOARD_ADS7128_COUNT > 0)
-{1000, 8},
+{1001, 8},
 #endif
 #if EFI_PROD_CODE && (BOARD_MC33810_COUNT > 0)
-{996, 4},
+{997, 4},
 #endif
 #if EFI_PROD_CODE && EFI_ELECTRONIC_THROTTLE_BODY && FULL_SD_LOGS
-{942, 42},
+{943, 42},
 #endif
 #if EFI_PROD_CODE && EFI_IDLE_CONTROL
-{608, 4},
+{609, 4},
 #endif
 #if EFI_SENT_SUPPORT
-{987, 3},
+{988, 3},
 #endif
 #if EFI_SHAFT_POSITION_INPUT
-{821, 25},
-{896, 4},
+{822, 25},
+{897, 4},
 #endif
 #if EFI_SHAFT_POSITION_INPUT && FULL_SD_LOGS
-{846, 50},
+{847, 50},
 #endif
 #if EFI_VVT_PID
-{990, 3},
+{991, 3},
 #endif
 #if FULL_SD_LOGS
-{670, 11},
+{671, 11},
 #endif
 #if MODULE_VVL_CONTROLLER
-{1028, 6},
+{1029, 6},
 #endif
 #if ROTATIONAL_IDLE_CONTROLLER
-{1034, 6},
+{1035, 6},
 #endif
 };

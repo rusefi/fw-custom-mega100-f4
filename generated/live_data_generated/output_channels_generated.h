@@ -497,713 +497,702 @@ struct output_channels_s {
 	 */
 	uint16_t recentErrorCode[8] = {};
 	/**
-	 * units: val
+	 * Logic analyzer duty
+	 * units: %
 	 * offset 144
 	 */
-	float debugFloatField1 = (float)0;
+	scaled_channel<uint16_t, 100, 1> logicAnalyzerDuty[LOGIC_ANALYZER_CHANNEL_COUNT] = {};
 	/**
-	 * units: val
-	 * offset 148
-	 */
-	float debugFloatField2 = (float)0;
-	/**
-	 * units: val
+	 * Logic analyzer frequency
+	 * units: Hz
 	 * offset 152
 	 */
-	float debugFloatField3 = (float)0;
-	/**
-	 * units: val
-	 * offset 156
-	 */
-	float debugFloatField4 = (float)0;
-	/**
-	 * units: val
-	 * offset 160
-	 */
-	float debugFloatField5 = (float)0;
-	/**
-	 * units: val
-	 * offset 164
-	 */
-	float debugFloatField6 = (float)0;
+	uint32_t logicAnalyzerFrequency[LOGIC_ANALYZER_CHANNEL_COUNT] = {};
 	/**
 	 * units: val
 	 * offset 168
 	 */
-	float debugFloatField7 = (float)0;
+	uint32_t debugIntField1 = (uint32_t)0;
 	/**
 	 * units: val
 	 * offset 172
 	 */
-	uint32_t debugIntField1 = (uint32_t)0;
+	uint32_t debugIntField2 = (uint32_t)0;
 	/**
 	 * units: val
 	 * offset 176
 	 */
-	uint32_t debugIntField2 = (uint32_t)0;
+	uint32_t debugIntField3 = (uint32_t)0;
 	/**
 	 * units: val
 	 * offset 180
 	 */
-	uint32_t debugIntField3 = (uint32_t)0;
-	/**
-	 * units: val
-	 * offset 184
-	 */
 	uint32_t debugIntField4 = (uint32_t)0;
 	/**
 	 * units: val
-	 * offset 188
+	 * offset 184
 	 */
 	uint32_t debugIntField5 = (uint32_t)0;
 	/**
 	 * EGT
 	 * units: deg C
-	 * offset 192
+	 * offset 188
 	 */
 	scaled_channel<int16_t, 4, 1> egt[EGT_CHANNEL_COUNT] = {};
 	/**
 	 * @@GAUGE_NAME_IDLE_POSITION@@
 	 * units: %
-	 * offset 208
+	 * offset 204
 	 */
 	scaled_channel<int16_t, 100, 1> idlePositionSensor = (int16_t)0;
 	/**
 	 * @@GAUGE_NAME_AFR@@
 	 * units: AFR
-	 * offset 210
+	 * offset 206
 	 */
 	scaled_channel<uint16_t, 1000, 1> AFRValue = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_AFR2@@
 	 * units: AFR
-	 * offset 212
+	 * offset 208
 	 */
 	scaled_channel<uint16_t, 1000, 1> AFRValue2 = (uint16_t)0;
 	/**
 	 * @@SMOOTHED_GAUGE_NAME_AFR@@
 	 * units: AFR
-	 * offset 214
+	 * offset 210
 	 */
 	scaled_channel<uint16_t, 1000, 1> SmoothedAFRValue = (uint16_t)0;
 	/**
 	 * @@SMOOTHED_GAUGE_NAME_AFR2@@
 	 * units: AFR
-	 * offset 216
+	 * offset 212
 	 */
 	scaled_channel<uint16_t, 1000, 1> SmoothedAFRValue2 = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_LAMBDA2@@
-	 * offset 218
+	 * offset 214
 	 */
 	scaled_channel<uint16_t, 10000, 1> lambdaValue2 = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_VVT_B1E@@
 	 * units: deg
-	 * offset 220
+	 * offset 216
 	 */
 	scaled_channel<int16_t, 50, 1> vvtPositionB1E = (int16_t)0;
 	/**
 	 * @@GAUGE_NAME_VVT_B2I@@
 	 * units: deg
-	 * offset 222
+	 * offset 218
 	 */
 	scaled_channel<int16_t, 50, 1> vvtPositionB2I = (int16_t)0;
 	/**
 	 * @@GAUGE_NAME_VVT_B2E@@
 	 * units: deg
-	 * offset 224
+	 * offset 220
 	 */
 	scaled_channel<int16_t, 50, 1> vvtPositionB2E = (int16_t)0;
 	/**
 	 * @@GAUGE_NAME_ACCEL_VERT@@
 	 * units: G
-	 * offset 226
+	 * offset 222
 	 */
 	scaled_channel<int16_t, 1000, 1> accelerationVert = (int16_t)0;
 	/**
 	 * @@GAUGE_NAME_GYRO_YAW@@
 	 * units: deg/sec
-	 * offset 228
+	 * offset 224
 	 */
 	scaled_channel<int16_t, 1000, 1> gyroYaw = (int16_t)0;
 	/**
 	 * units: deg
-	 * offset 230
+	 * offset 226
 	 */
 	int8_t vvtTargets[4] = {};
 	/**
 	 * @@GAUGE_NAME_TURBO_SPEED@@
 	 * units: hz
-	 * offset 234
+	 * offset 230
 	 */
 	uint16_t turboSpeed = (uint16_t)0;
 	/**
 	 * Ign: Timing Cyl
 	 * units: deg
-	 * offset 236
+	 * offset 232
 	 */
 	scaled_channel<int16_t, 50, 1> ignitionAdvanceCyl[MAX_CYLINDER_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 260
+	 * offset 256
 	 */
 	scaled_channel<int16_t, 100, 1> tps1Split = (int16_t)0;
 	/**
 	 * units: %
-	 * offset 262
+	 * offset 258
 	 */
 	scaled_channel<int16_t, 100, 1> tps2Split = (int16_t)0;
 	/**
 	 * units: %
-	 * offset 264
+	 * offset 260
 	 */
 	scaled_channel<int16_t, 100, 1> tps12Split = (int16_t)0;
 	/**
 	 * units: %
-	 * offset 266
+	 * offset 262
 	 */
 	scaled_channel<int16_t, 100, 1> accPedalSplit = (int16_t)0;
 	/**
 	 * units: %
-	 * offset 268
+	 * offset 264
 	 */
 	scaled_channel<int16_t, 100, 1> accPedalUnfiltered = (int16_t)0;
 	/**
 	 * Ign: Cut Code
 	 * units: code
-	 * offset 270
+	 * offset 266
 	 */
 	int8_t sparkCutReason = (int8_t)0;
 	/**
 	 * Fuel: Cut Code
 	 * units: code
-	 * offset 271
+	 * offset 267
 	 */
 	int8_t fuelCutReason = (int8_t)0;
 	/**
 	 * @@GAUGE_NAME_AIR_FLOW_ESTIMATE@@
 	 * units: kg/h
-	 * offset 272
+	 * offset 268
 	 */
 	scaled_channel<uint16_t, 10, 1> mafEstimate = (uint16_t)0;
 	/**
 	 * sync: instant RPM
 	 * units: rpm
-	 * offset 274
+	 * offset 270
 	 */
 	uint16_t instantRpm = (uint16_t)0;
 	/**
-	 * offset 276
+	 * offset 272
 	 */
 	int8_t sparkCutReasonBlinker = (int8_t)0;
 	/**
-	 * offset 277
+	 * offset 273
 	 */
 	int8_t fuelCutReasonBlinker = (int8_t)0;
 	/**
 	 * @@GAUGE_NAME_FUEL_PRESSURE_HIGH@@
 	 * units: bar
-	 * offset 278
+	 * offset 274
 	 */
 	scaled_channel<int16_t, 10, 1> highFuelPressure = (int16_t)0;
 	/**
-	 * offset 280
+	 * offset 276
 	 */
 	float calibrationValue2 = (float)0;
 	/**
 	 * Lua: Tick counter
 	 * units: count
-	 * offset 284
+	 * offset 280
 	 */
 	uint32_t luaInvocationCounter = (uint32_t)0;
 	/**
 	 * Lua: Last tick duration
 	 * units: nt
-	 * offset 288
+	 * offset 284
 	 */
 	uint32_t luaLastCycleDuration = (uint32_t)0;
 	/**
-	 * offset 292
+	 * offset 288
 	 */
 	uint32_t vssEdgeCounter = (uint32_t)0;
 	/**
-	 * offset 296
+	 * offset 292
 	 */
 	uint32_t issEdgeCounter = (uint32_t)0;
 	/**
 	 * @@GAUGE_NAME_AUX_LINEAR_1@@
-	 * offset 300
+	 * offset 296
 	 */
 	float auxLinear1 = (float)0;
 	/**
 	 * @@GAUGE_NAME_AUX_LINEAR_2@@
-	 * offset 304
+	 * offset 300
 	 */
 	float auxLinear2 = (float)0;
 	/**
 	 * @@GAUGE_NAME_AUX_LINEAR_3@@
-	 * offset 308
+	 * offset 304
 	 */
 	float auxLinear3 = (float)0;
 	/**
 	 * @@GAUGE_NAME_AUX_LINEAR_4@@
-	 * offset 312
+	 * offset 308
 	 */
 	float auxLinear4 = (float)0;
 	/**
 	 * units: kPa
-	 * offset 316
+	 * offset 312
 	 */
 	scaled_channel<uint16_t, 10, 1> fallbackMap = (uint16_t)0;
 	/**
 	 * Effective MAP
 	 * units: kPa
-	 * offset 318
+	 * offset 314
 	 */
 	scaled_channel<uint16_t, 10, 1> effectiveMap = (uint16_t)0;
 	/**
 	 * AE: Map Pred New Cycles
-	 * offset 320
+	 * offset 316
 	 */
 	uint16_t predTimerResetCnt = (uint16_t)0;
 	/**
 	 * AE: Map Pred Expired
-	 * offset 322
+	 * offset 318
 	 */
 	uint16_t mapPredEventOver = (uint16_t)0;
 	/**
 	 * Instant MAP
 	 * units: kPa
-	 * offset 324
+	 * offset 320
 	 */
 	scaled_channel<uint16_t, 30, 1> instantMAPValue = (uint16_t)0;
 	/**
 	 * units: us
-	 * offset 326
+	 * offset 322
 	 */
 	uint16_t maxLockedDuration = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_CAN_WRITE_OK@@
-	 * offset 328
+	 * offset 324
 	 */
 	uint16_t canWriteOk = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_CAN_WRITE_ERR@@
-	 * offset 330
+	 * offset 326
 	 */
 	uint16_t canWriteNotOk = (uint16_t)0;
 	/**
-	 * offset 332
+	 * offset 328
 	 */
 	uint32_t triggerPrimaryFall = (uint32_t)0;
 	/**
-	 * offset 336
+	 * offset 332
 	 */
 	uint32_t triggerPrimaryRise = (uint32_t)0;
 	/**
-	 * offset 340
+	 * offset 336
 	 */
 	uint32_t triggerSecondaryFall = (uint32_t)0;
 	/**
-	 * offset 344
+	 * offset 340
 	 */
 	uint32_t triggerSecondaryRise = (uint32_t)0;
 	/**
-	 * offset 348
+	 * offset 344
 	 */
 	uint8_t starterState = (uint8_t)0;
 	/**
-	 * offset 349
+	 * offset 345
 	 */
 	uint8_t starterRelayDisable = (uint8_t)0;
 	/**
 	 * Ign: Multispark count
-	 * offset 350
+	 * offset 346
 	 */
 	uint8_t multiSparkCounter = (uint8_t)0;
 	/**
-	 * offset 351
+	 * offset 347
 	 */
 	uint8_t extiOverflowCount = (uint8_t)0;
 	/**
-	 * offset 352
+	 * offset 348
 	 */
 	pid_status_s alternatorStatus;
 	/**
-	 * offset 368
+	 * offset 364
 	 */
 	pid_status_s idleStatus;
 	/**
-	 * offset 384
+	 * offset 380
 	 */
 	pid_status_s etbStatus;
 	/**
-	 * offset 400
+	 * offset 396
 	 */
 	pid_status_s boostStatus;
 	/**
-	 * offset 416
+	 * offset 412
 	 */
 	pid_status_s wastegateDcStatus;
 	/**
-	 * offset 432
+	 * offset 428
 	 */
 	pid_status_s vvtStatus[CAM_INPUTS_COUNT] = {};
 	/**
 	 * Aux speed 1
 	 * units: s
-	 * offset 496
+	 * offset 492
 	 */
 	uint16_t auxSpeed1 = (uint16_t)0;
 	/**
 	 * Aux speed 2
 	 * units: s
-	 * offset 498
+	 * offset 494
 	 */
 	uint16_t auxSpeed2 = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_ISS@@
 	 * units: RPM
-	 * offset 500
+	 * offset 496
 	 */
 	int16_t ISSValue = (int16_t)0;
 	/**
 	 * GPPWM Output
 	 * units: %
-	 * offset 502
+	 * offset 498
 	 */
 	scaled_channel<uint8_t, 2, 1> gppwmOutput[4] = {};
 	/**
-	 * offset 506
+	 * offset 502
 	 */
 	scaled_channel<int16_t, 1, 1> gppwmXAxis[4] = {};
 	/**
-	 * offset 514
+	 * offset 510
 	 */
 	scaled_channel<int16_t, 10, 1> gppwmYAxis[4] = {};
 	/**
-	 * offset 522
+	 * offset 518
 	 */
 	scaled_channel<int16_t, 10, 1> ignBlendParameter[IGN_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 530
+	 * offset 526
 	 */
 	scaled_channel<uint8_t, 2, 1> ignBlendBias[IGN_BLEND_COUNT] = {};
 	/**
 	 * units: deg
-	 * offset 534
+	 * offset 530
 	 */
 	scaled_channel<int16_t, 100, 1> ignBlendOutput[IGN_BLEND_COUNT] = {};
 	/**
-	 * offset 542
+	 * offset 538
 	 */
 	scaled_channel<int16_t, 10, 1> ignBlendYAxis[IGN_BLEND_COUNT] = {};
 	/**
-	 * offset 550
+	 * offset 546
 	 */
 	scaled_channel<int16_t, 10, 1> veBlendParameter[VE_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 558
+	 * offset 554
 	 */
 	scaled_channel<uint8_t, 2, 1> veBlendBias[VE_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 562
+	 * offset 558
 	 */
 	scaled_channel<int16_t, 100, 1> veBlendOutput[VE_BLEND_COUNT] = {};
 	/**
-	 * offset 570
+	 * offset 566
 	 */
 	scaled_channel<int16_t, 10, 1> veBlendYAxis[VE_BLEND_COUNT] = {};
 	/**
-	 * offset 578
+	 * offset 574
 	 */
 	scaled_channel<int16_t, 10, 1> secondVeBlendParameter = (int16_t)0;
 	/**
-	 * offset 580
+	 * offset 576
 	 */
 	scaled_channel<int16_t, 10, 1> secondIgnitionBlendParameter = (int16_t)0;
 	/**
 	 * units: %
-	 * offset 582
+	 * offset 578
 	 */
 	scaled_channel<uint8_t, 2, 1> secondVeBlendBias = (uint8_t)0;
 	/**
 	 * units: %
-	 * offset 583
+	 * offset 579
 	 */
 	scaled_channel<uint8_t, 2, 1> secondIgnitionBlendBias = (uint8_t)0;
 	/**
-	 * offset 584
+	 * offset 580
 	 */
 	scaled_channel<int16_t, 10, 1> boostOpenLoopBlendParameter[BOOST_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 588
+	 * offset 584
 	 */
 	scaled_channel<uint8_t, 2, 1> boostOpenLoopBlendBias[BOOST_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 590
+	 * offset 586
 	 */
 	int8_t boostOpenLoopBlendOutput[BOOST_BLEND_COUNT] = {};
 	/**
-	 * offset 592
+	 * offset 588
 	 */
 	scaled_channel<int16_t, 10, 1> boostOpenLoopBlendYAxis[BOOST_BLEND_COUNT] = {};
 	/**
-	 * offset 596
+	 * offset 592
 	 */
 	scaled_channel<int16_t, 10, 1> boostClosedLoopBlendParameter[BOOST_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 600
+	 * offset 596
 	 */
 	scaled_channel<uint8_t, 2, 1> boostClosedLoopBlendBias[BOOST_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 602
+	 * offset 598
 	 */
 	scaled_channel<int16_t, 10, 1> boostClosedLoopBlendOutput[BOOST_BLEND_COUNT] = {};
 	/**
-	 * offset 606
+	 * offset 602
 	 */
 	scaled_channel<int16_t, 10, 1> boostClosedLoopBlendYAxis[BOOST_BLEND_COUNT] = {};
 	/**
-	 * offset 610
+	 * offset 606
 	 */
 	scaled_channel<int16_t, 10, 1> targetAfrBlendParameter[TARGET_AFR_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 614
+	 * offset 610
 	 */
 	scaled_channel<uint8_t, 2, 1> targetAfrBlendBias[TARGET_AFR_BLEND_COUNT] = {};
 	/**
 	 * units: %
-	 * offset 616
+	 * offset 612
 	 */
 	scaled_channel<int16_t, 10, 1> targetAfrBlendOutput[TARGET_AFR_BLEND_COUNT] = {};
 	/**
-	 * offset 620
+	 * offset 616
 	 */
 	scaled_channel<int16_t, 10, 1> targetAfrBlendYAxis[TARGET_AFR_BLEND_COUNT] = {};
 	/**
 	 * @@GAUGE_NAME_FUEL_LAST_INJECTION_STAGE_2@@
 	 * units: ms
-	 * offset 624
+	 * offset 620
 	 */
 	scaled_channel<uint16_t, 300, 1> actualLastInjectionStage2 = (uint16_t)0;
 	/**
 	 * units: count
-	 * offset 626
+	 * offset 622
 	 */
 	uint16_t testBenchIter = (uint16_t)0;
 	/**
-	offset 628 bit 0 */
+	offset 624 bit 0 */
 	bool coilState1 : 1 {};
 	/**
-	offset 628 bit 1 */
+	offset 624 bit 1 */
 	bool coilState2 : 1 {};
 	/**
-	offset 628 bit 2 */
+	offset 624 bit 2 */
 	bool coilState3 : 1 {};
 	/**
-	offset 628 bit 3 */
+	offset 624 bit 3 */
 	bool coilState4 : 1 {};
 	/**
-	offset 628 bit 4 */
+	offset 624 bit 4 */
 	bool coilState5 : 1 {};
 	/**
-	offset 628 bit 5 */
+	offset 624 bit 5 */
 	bool coilState6 : 1 {};
 	/**
-	offset 628 bit 6 */
+	offset 624 bit 6 */
 	bool coilState7 : 1 {};
 	/**
-	offset 628 bit 7 */
+	offset 624 bit 7 */
 	bool coilState8 : 1 {};
 	/**
-	offset 628 bit 8 */
+	offset 624 bit 8 */
 	bool coilState9 : 1 {};
 	/**
-	offset 628 bit 9 */
+	offset 624 bit 9 */
 	bool coilState10 : 1 {};
 	/**
-	offset 628 bit 10 */
+	offset 624 bit 10 */
 	bool coilState11 : 1 {};
 	/**
-	offset 628 bit 11 */
+	offset 624 bit 11 */
 	bool coilState12 : 1 {};
 	/**
-	offset 628 bit 12 */
+	offset 624 bit 12 */
 	bool injectorState1 : 1 {};
 	/**
-	offset 628 bit 13 */
+	offset 624 bit 13 */
 	bool injectorState2 : 1 {};
 	/**
-	offset 628 bit 14 */
+	offset 624 bit 14 */
 	bool injectorState3 : 1 {};
 	/**
-	offset 628 bit 15 */
+	offset 624 bit 15 */
 	bool injectorState4 : 1 {};
 	/**
-	offset 628 bit 16 */
+	offset 624 bit 16 */
 	bool injectorState5 : 1 {};
 	/**
-	offset 628 bit 17 */
+	offset 624 bit 17 */
 	bool injectorState6 : 1 {};
 	/**
-	offset 628 bit 18 */
+	offset 624 bit 18 */
 	bool injectorState7 : 1 {};
 	/**
-	offset 628 bit 19 */
+	offset 624 bit 19 */
 	bool injectorState8 : 1 {};
 	/**
-	offset 628 bit 20 */
+	offset 624 bit 20 */
 	bool injectorState9 : 1 {};
 	/**
-	offset 628 bit 21 */
+	offset 624 bit 21 */
 	bool injectorState10 : 1 {};
 	/**
-	offset 628 bit 22 */
+	offset 624 bit 22 */
 	bool injectorState11 : 1 {};
 	/**
-	offset 628 bit 23 */
+	offset 624 bit 23 */
 	bool injectorState12 : 1 {};
 	/**
-	offset 628 bit 24 */
+	offset 624 bit 24 */
 	bool triggerChannel1 : 1 {};
 	/**
-	offset 628 bit 25 */
+	offset 624 bit 25 */
 	bool triggerChannel2 : 1 {};
 	/**
 	 * bank 1 intake cam input
-	offset 628 bit 26 */
+	offset 624 bit 26 */
 	bool vvtChannel1 : 1 {};
 	/**
 	 * bank 1 exhaust cam input
-	offset 628 bit 27 */
+	offset 624 bit 27 */
 	bool vvtChannel2 : 1 {};
 	/**
 	 * bank 2 intake cam input
-	offset 628 bit 28 */
+	offset 624 bit 28 */
 	bool vvtChannel3 : 1 {};
 	/**
 	 * bank 2 exhaust cam input
-	offset 628 bit 29 */
+	offset 624 bit 29 */
 	bool vvtChannel4 : 1 {};
 	/**
 	 * AE: Map Prediction Active
-	offset 628 bit 30 */
+	offset 624 bit 30 */
 	bool isMapPredictionActive : 1 {};
 	/**
 	 * Error: Flex
-	offset 628 bit 31 */
+	offset 624 bit 31 */
 	bool isFlexError : 1 {};
 	/**
-	 * offset 632
+	 * offset 628
 	 */
 	uint32_t outputRequestPeriod = (uint32_t)0;
 	/**
-	 * offset 636
+	 * offset 632
 	 */
 	float mapFast = (float)0;
 	/**
 	 * Lua: Gauge
 	 * units: value
-	 * offset 640
+	 * offset 636
 	 */
 	float luaGauges[LUA_GAUGE_COUNT] = {};
 	/**
 	 * @@GAUGE_NAME_AIR_FLOW_MEASURED_2@@
 	 * units: kg/h
-	 * offset 672
+	 * offset 668
 	 */
 	scaled_channel<uint16_t, 10, 1> mafMeasured2 = (uint16_t)0;
 	/**
-	 * offset 674
+	 * offset 670
 	 */
 	uint16_t schedulingUsedCount = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_VVS@@
 	 * units: kph
-	 * offset 676
+	 * offset 672
 	 */
 	scaled_channel<uint16_t, 100, 1> vehicleSpeedKph = (uint16_t)0;
 	/**
 	 * units: %
-	 * offset 678
+	 * offset 674
 	 */
 	scaled_channel<uint16_t, 100, 1> Gego = (uint16_t)0;
 	/**
 	 * units: deg C
-	 * offset 680
+	 * offset 676
 	 */
 	scaled_channel<int16_t, 100, 1> oilTemp = (int16_t)0;
 	/**
 	 * units: deg C
-	 * offset 682
+	 * offset 678
 	 */
 	scaled_channel<int16_t, 100, 1> fuelTemp = (int16_t)0;
 	/**
 	 * units: deg C
-	 * offset 684
+	 * offset 680
 	 */
 	scaled_channel<int16_t, 100, 1> ambientTemp = (int16_t)0;
 	/**
 	 * units: deg C
-	 * offset 686
+	 * offset 682
 	 */
 	scaled_channel<int16_t, 100, 1> compressorDischargeTemp = (int16_t)0;
 	/**
 	 * units: kPa
-	 * offset 688
+	 * offset 684
 	 */
 	scaled_channel<uint16_t, 30, 1> compressorDischargePressure = (uint16_t)0;
 	/**
 	 * units: kPa
-	 * offset 690
+	 * offset 686
 	 */
 	scaled_channel<uint16_t, 30, 1> throttleInletPressure = (uint16_t)0;
 	/**
 	 * units: sec
-	 * offset 692
+	 * offset 688
 	 */
 	uint16_t ignitionOnTime = (uint16_t)0;
 	/**
 	 * units: sec
-	 * offset 694
+	 * offset 690
 	 */
 	uint16_t engineRunTime = (uint16_t)0;
 	/**
 	 * units: km
-	 * offset 696
+	 * offset 692
 	 */
 	scaled_channel<uint16_t, 10, 1> distanceTraveled = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_AFR_GAS_SCALE@@
 	 * units: AFR
-	 * offset 698
+	 * offset 694
 	 */
 	scaled_channel<uint16_t, 1000, 1> afrGasolineScale = (uint16_t)0;
 	/**
 	 * @@GAUGE_NAME_AFR2_GAS_SCALE@@
 	 * units: AFR
-	 * offset 700
+	 * offset 696
 	 */
 	scaled_channel<uint16_t, 1000, 1> afr2GasolineScale = (uint16_t)0;
 	/**
-	 * offset 702
+	 * offset 698
 	 */
 	uint8_t calibrationMode = (uint8_t)0;
 	/**
-	 * Idle: Stepper target position
-	 * offset 703
+	 * need 4 byte alignment
+	 * units: units
+	 * offset 699
 	 */
-	uint8_t idleStepperTargetPosition = (uint8_t)0;
+	uint8_t alignmentFill_at_699[1] = {};
+	/**
+	 * Idle: Stepper target position
+	 * offset 700
+	 */
+	uint16_t idleStepperTargetPosition = (uint16_t)0;
+	/**
+	 * need 4 byte alignment
+	 * units: units
+	 * offset 702
+	 */
+	uint8_t alignmentFill_at_702[2] = {};
 	/**
 	 * offset 704
 	 */
@@ -1413,82 +1402,82 @@ struct output_channels_s {
 	bool transmissionSlipPercentValid : 1 {};
 	/**
 	offset 816 bit 6 */
-	bool unusedBit_291_6 : 1 {};
+	bool unusedBit_288_6 : 1 {};
 	/**
 	offset 816 bit 7 */
-	bool unusedBit_291_7 : 1 {};
+	bool unusedBit_288_7 : 1 {};
 	/**
 	offset 816 bit 8 */
-	bool unusedBit_291_8 : 1 {};
+	bool unusedBit_288_8 : 1 {};
 	/**
 	offset 816 bit 9 */
-	bool unusedBit_291_9 : 1 {};
+	bool unusedBit_288_9 : 1 {};
 	/**
 	offset 816 bit 10 */
-	bool unusedBit_291_10 : 1 {};
+	bool unusedBit_288_10 : 1 {};
 	/**
 	offset 816 bit 11 */
-	bool unusedBit_291_11 : 1 {};
+	bool unusedBit_288_11 : 1 {};
 	/**
 	offset 816 bit 12 */
-	bool unusedBit_291_12 : 1 {};
+	bool unusedBit_288_12 : 1 {};
 	/**
 	offset 816 bit 13 */
-	bool unusedBit_291_13 : 1 {};
+	bool unusedBit_288_13 : 1 {};
 	/**
 	offset 816 bit 14 */
-	bool unusedBit_291_14 : 1 {};
+	bool unusedBit_288_14 : 1 {};
 	/**
 	offset 816 bit 15 */
-	bool unusedBit_291_15 : 1 {};
+	bool unusedBit_288_15 : 1 {};
 	/**
 	offset 816 bit 16 */
-	bool unusedBit_291_16 : 1 {};
+	bool unusedBit_288_16 : 1 {};
 	/**
 	offset 816 bit 17 */
-	bool unusedBit_291_17 : 1 {};
+	bool unusedBit_288_17 : 1 {};
 	/**
 	offset 816 bit 18 */
-	bool unusedBit_291_18 : 1 {};
+	bool unusedBit_288_18 : 1 {};
 	/**
 	offset 816 bit 19 */
-	bool unusedBit_291_19 : 1 {};
+	bool unusedBit_288_19 : 1 {};
 	/**
 	offset 816 bit 20 */
-	bool unusedBit_291_20 : 1 {};
+	bool unusedBit_288_20 : 1 {};
 	/**
 	offset 816 bit 21 */
-	bool unusedBit_291_21 : 1 {};
+	bool unusedBit_288_21 : 1 {};
 	/**
 	offset 816 bit 22 */
-	bool unusedBit_291_22 : 1 {};
+	bool unusedBit_288_22 : 1 {};
 	/**
 	offset 816 bit 23 */
-	bool unusedBit_291_23 : 1 {};
+	bool unusedBit_288_23 : 1 {};
 	/**
 	offset 816 bit 24 */
-	bool unusedBit_291_24 : 1 {};
+	bool unusedBit_288_24 : 1 {};
 	/**
 	offset 816 bit 25 */
-	bool unusedBit_291_25 : 1 {};
+	bool unusedBit_288_25 : 1 {};
 	/**
 	offset 816 bit 26 */
-	bool unusedBit_291_26 : 1 {};
+	bool unusedBit_288_26 : 1 {};
 	/**
 	offset 816 bit 27 */
-	bool unusedBit_291_27 : 1 {};
+	bool unusedBit_288_27 : 1 {};
 	/**
 	offset 816 bit 28 */
-	bool unusedBit_291_28 : 1 {};
+	bool unusedBit_288_28 : 1 {};
 	/**
 	offset 816 bit 29 */
-	bool unusedBit_291_29 : 1 {};
+	bool unusedBit_288_29 : 1 {};
 	/**
 	offset 816 bit 30 */
-	bool unusedBit_291_30 : 1 {};
+	bool unusedBit_288_30 : 1 {};
 	/**
 	offset 816 bit 31 */
-	bool unusedBit_291_31 : 1 {};
+	bool unusedBit_288_31 : 1 {};
 	/**
 	 * Output Shaft Speed
 	 * units: RPM
@@ -1896,61 +1885,61 @@ struct output_channels_s {
 	bool vvtPositionB2EValid : 1 {};
 	/**
 	offset 924 bit 13 */
-	bool unusedBit_400_13 : 1 {};
+	bool unusedBit_397_13 : 1 {};
 	/**
 	offset 924 bit 14 */
-	bool unusedBit_400_14 : 1 {};
+	bool unusedBit_397_14 : 1 {};
 	/**
 	offset 924 bit 15 */
-	bool unusedBit_400_15 : 1 {};
+	bool unusedBit_397_15 : 1 {};
 	/**
 	offset 924 bit 16 */
-	bool unusedBit_400_16 : 1 {};
+	bool unusedBit_397_16 : 1 {};
 	/**
 	offset 924 bit 17 */
-	bool unusedBit_400_17 : 1 {};
+	bool unusedBit_397_17 : 1 {};
 	/**
 	offset 924 bit 18 */
-	bool unusedBit_400_18 : 1 {};
+	bool unusedBit_397_18 : 1 {};
 	/**
 	offset 924 bit 19 */
-	bool unusedBit_400_19 : 1 {};
+	bool unusedBit_397_19 : 1 {};
 	/**
 	offset 924 bit 20 */
-	bool unusedBit_400_20 : 1 {};
+	bool unusedBit_397_20 : 1 {};
 	/**
 	offset 924 bit 21 */
-	bool unusedBit_400_21 : 1 {};
+	bool unusedBit_397_21 : 1 {};
 	/**
 	offset 924 bit 22 */
-	bool unusedBit_400_22 : 1 {};
+	bool unusedBit_397_22 : 1 {};
 	/**
 	offset 924 bit 23 */
-	bool unusedBit_400_23 : 1 {};
+	bool unusedBit_397_23 : 1 {};
 	/**
 	offset 924 bit 24 */
-	bool unusedBit_400_24 : 1 {};
+	bool unusedBit_397_24 : 1 {};
 	/**
 	offset 924 bit 25 */
-	bool unusedBit_400_25 : 1 {};
+	bool unusedBit_397_25 : 1 {};
 	/**
 	offset 924 bit 26 */
-	bool unusedBit_400_26 : 1 {};
+	bool unusedBit_397_26 : 1 {};
 	/**
 	offset 924 bit 27 */
-	bool unusedBit_400_27 : 1 {};
+	bool unusedBit_397_27 : 1 {};
 	/**
 	offset 924 bit 28 */
-	bool unusedBit_400_28 : 1 {};
+	bool unusedBit_397_28 : 1 {};
 	/**
 	offset 924 bit 29 */
-	bool unusedBit_400_29 : 1 {};
+	bool unusedBit_397_29 : 1 {};
 	/**
 	offset 924 bit 30 */
-	bool unusedBit_400_30 : 1 {};
+	bool unusedBit_397_30 : 1 {};
 	/**
 	offset 924 bit 31 */
-	bool unusedBit_400_31 : 1 {};
+	bool unusedBit_397_31 : 1 {};
 };
 static_assert(sizeof(output_channels_s) == 928);
 

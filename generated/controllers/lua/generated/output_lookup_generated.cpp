@@ -283,27 +283,6 @@ float getOutputValueByHash(const int hash) {
 // lastErrorCode
 		case -1346040258:
 			return engine->outputChannels.lastErrorCode;
-// debugFloatField1
-		case 1240443767:
-			return engine->outputChannels.debugFloatField1;
-// debugFloatField2
-		case 1240443768:
-			return engine->outputChannels.debugFloatField2;
-// debugFloatField3
-		case 1240443769:
-			return engine->outputChannels.debugFloatField3;
-// debugFloatField4
-		case 1240443770:
-			return engine->outputChannels.debugFloatField4;
-// debugFloatField5
-		case 1240443771:
-			return engine->outputChannels.debugFloatField5;
-// debugFloatField6
-		case 1240443772:
-			return engine->outputChannels.debugFloatField6;
-// debugFloatField7
-		case 1240443773:
-			return engine->outputChannels.debugFloatField7;
 // debugIntField1
 		case -183564276:
 			return engine->outputChannels.debugIntField1;
@@ -1645,6 +1624,21 @@ float getOutputValueByHash(const int hash) {
 // wotEnrichmentAfrAdder
 		case -1996371419:
 			return engine->module<WotEnrichment>()->wotEnrichmentAfrAdder;
+// indicatedTorque
+		case 1570863978:
+			return engine->module<TorqueEstimator>()->indicatedTorque;
+// adjustedTorque
+		case -1333157447:
+			return engine->module<TorqueEstimator>()->adjustedTorque;
+// mechanicalTorqueLoss
+		case 1237974155:
+			return engine->module<TorqueEstimator>()->mechanicalTorqueLoss;
+// sparkEfficiency
+		case 547926939:
+			return engine->module<TorqueEstimator>()->sparkEfficiency * 100.0f;
+// cutEfficiency
+		case -1859527514:
+			return engine->module<TorqueEstimator>()->cutEfficiency * 100.0f;
 #if EFI_ANTILAG_SYSTEM && FULL_SD_LOGS
 // isAntilagCondition
 		case 2108966952:
