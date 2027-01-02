@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <msq xmlns="http://www.msefi.com/:msq">
     <page/>
-    <page number="0" size="18196">
+    <page number="0" size="18276">
         <constant name="accelEnrichmentMode">"MS Adder"</constant>
         <constant name="accelerometerCsPin">"NONE"</constant>
         <constant name="accelerometerCsPinMode">"default"</constant>
@@ -610,7 +610,7 @@
          1050
 </constant>
         <constant digits="0" name="byFirmwareVersion" units="index">0</constant>
-        <constant digits="0" name="calibrationBirthday" units="">20261231</constant>
+        <constant digits="0" name="calibrationBirthday" units="">20270102</constant>
         <constant digits="0" name="camDecoder2jzPosition" units="angle">95</constant>
         <constant digits="0" name="camDecoder2jzPrecision" units="">40</constant>
         <constant name="camInputs1">"NONE"</constant>
@@ -1103,6 +1103,7 @@
         <constant name="enableOilPressureProtect">"no"</constant>
         <constant name="enableSoftwareKnock">"disabled"</constant>
         <constant name="enableStagedInjection">"disabled"</constant>
+        <constant name="enableTorqueEstimator">"enabled"</constant>
         <constant name="enableTrailingSparks">"no"</constant>
         <constant name="enableVerboseCanTx">"no"</constant>
         <constant digits="0" name="engineChartSize" units="count">400</constant>
@@ -2670,6 +2671,34 @@
          3.08 1.64 1.15 1.19 0.99 0.76 0.64 0.6
 </constant>
         <constant digits="2" name="injectorSecondary_flow" units="">200.0</constant>
+        <constant cols="1" digits="1" name="injectorSmallPulseCurve" rows="12" units="%">
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+</constant>
+        <constant cols="1" digits="3" name="injectorSmallPulseCurveBins" rows="12" units="ms">
+         0.0
+         0.2
+         0.4
+         0.6
+         0.8
+         1.0
+         1.2
+         1.4
+         1.6
+         1.8
+         2.0
+         2.2
+</constant>
         <constant cols="1" digits="0" name="injectorStagingLoadBins" rows="6" units="{bitStringValue(afrLoadUnitLabels, afrLoadUnitIdx)}">
          0
          20
@@ -3395,6 +3424,26 @@
          0
          0
          0
+</constant>
+        <constant cols="1" digits="0" name="minimumTorqueRpmBins" rows="8" units="RPM">
+         800
+         1500
+         2500
+         3500
+         4500
+         5500
+         6500
+         7500
+</constant>
+        <constant cols="1" digits="1" name="minimumTorqueValues" rows="8" units="Nm">
+         0.0
+         -30.0
+         -36.0
+         -44.0
+         -53.0
+         -64.0
+         -76.0
+         -90.0
 </constant>
         <constant digits="0" name="minOilPressureAfterStart" units="{bitStringValue(pressureUnitsLabels, useMetricOnInterface)}">0</constant>
         <constant digits="0" name="misfireConsecutiveCount" units="events">0</constant>
@@ -5191,7 +5240,7 @@
          1.15
          1.2
 </constant>
-        <constant cols="1" digits="0" name="tractionControlSpeedBins" rows="6" units="RPM">
+        <constant cols="1" digits="0" name="tractionControlSpeedBins" rows="6" units="{bitStringValue(velocityUnitsLabels, useMetricOnInterface)}">
          10
          30
          55
@@ -5978,8 +6027,8 @@
 </constant>
         <constant name="yesUnderstandLocking">"no"</constant>
     </page>
-    <versionInfo firmwareInfo="20261228" nPages="1" signature="rusEFI main.2026.12.31.mega100.2241927512" version="5.0"/>
-    <bibliography author="rusEFI 20261228" writeDate="date"/>
+    <versionInfo firmwareInfo="20261230" nPages="1" signature="rusEFI main.2027.01.02.mega100.508022802" version="5.0"/>
+    <bibliography author="rusEFI 20261230" writeDate="date"/>
     <settings/>
     <userComments/>
 </msq>
